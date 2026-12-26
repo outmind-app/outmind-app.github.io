@@ -1,20 +1,292 @@
 <!doctype html>
-<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<base href="../">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>OUTMIND · Seni oyalayan uygulamaları kilitle</title>
-<meta name="description" content="Seni oyalayan uygulamaları seçtiğin süre kilitleyen iPhone uygulaması. Ücretsiz indir.">
-<meta name="robots" content="noindex"><link rel="icon" href="../favicon.png">
-<meta property="og:title" content="OUTMIND: seni oyalayan uygulamaları kilitle"><meta property="og:image" content="https://outmind-app.github.io/img/icon.png">
+<meta name="description" content="OUTMIND, seni oyalayan uygulamaları seçtiğin süre kilitleyen iPhone uygulaması. Açmaya kalkarsan karşına Momo çıkar. Hesap yok, reklam yok. Ücretsiz indir.">
+<meta name="apple-itunes-app" content="app-id=6834087868">
+<link rel="canonical" href="https://outmind-app.github.io/">
+<meta property="og:url" content="https://outmind-app.github.io/">
+<meta property="og:title" content="OUTMIND · Seni oyalayanı Momo kilitler">
+<meta property="og:description" content="Uygulamaları ve süreyi sen seç, OUTMIND kilitlesin. iPhone için ücretsiz indir. Hesap yok, reklam yok.">
+<meta property="og:image" content="https://outmind-app.github.io/img/3d/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#6FC3F7">
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="img/icon.png">
 <style>
-*{box-sizing:border-box;margin:0}body{font-family:ui-rounded,-apple-system,"SF Pro Rounded",system-ui,sans-serif;color:#1c1e2e;background:radial-gradient(circle at 50% 210px,#fff0b2,#fdc53a 75%) no-repeat #fdc53a;min-height:100svh;padding:20px 20px calc(128px + env(safe-area-inset-bottom));text-align:center}
-main{max-width:520px;margin:auto}.m{width:min(50vw,215px);height:auto;display:block;margin:0 auto 10px}h1{font-size:clamp(31px,9vw,44px);line-height:1.07;font-weight:900;letter-spacing:-.02em}p{font-size:18px;line-height:1.4;font-weight:600;margin:12px auto 0;max-width:23em}
-.s{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:24px -20px 0;padding:0 20px 8px;scrollbar-width:none}.s::-webkit-scrollbar{display:none}figure{flex:0 0 44%;scroll-snap-align:center}figure img{width:100%;height:auto;border-radius:24px;border:4px solid #1c1e2e;display:block}figcaption{font-weight:800;font-size:15px;margin-top:8px}
-.f{font-size:15px;margin-top:20px}.f a{color:inherit}
-.b{position:fixed;inset:auto 0 0;padding:14px 20px calc(14px + env(safe-area-inset-bottom));background:linear-gradient(#fdc53a00,#fdc53a 32%)}.b a{display:block;max-width:480px;margin:auto;background:#1c1e2e;color:#ffd85c;text-decoration:none;font-size:21px;font-weight:900;padding:18px;border-radius:20px}.b small{display:block;margin-top:7px;font-size:13px;font-weight:700}
-a:focus-visible{outline:3px solid #fff;outline-offset:3px}
-</style></head><body><main>
-<img class="m" src="momo.webp" alt="Momo, kollarını kaldırmış gülüyor" width="620" height="620" fetchpriority="high">
-<h1>Seni oyalayan uygulamaları kilitle</h1>
-<p>Hangilerini, ne kadar süre: sen seç. Açmaya kalkarsan Momo karşına çıkar.</p>
-<div class="s"><figure><img src="kilit.webp" alt="Kilit ekranı: kızgın Momo, Tamam, artık yeter!" width="480" height="1044"><figcaption>Uygulama kilitli</figcaption></figure><figure><img src="ana.webp" alt="Ana ekran: 3D Momo ve dünyası" width="480" height="1044"><figcaption>Momo seninle büyür</figcaption></figure><figure><img src="odak.webp" alt="Odak ekranı: Momo koşuyor" width="480" height="1044"><figcaption>Odaklan, Momo koşsun</figcaption></figure></div>
-<p class="f">Hesap yok, reklam yok. Kilitlemek için iPhone'un Ekran Süresi iznini ister. İsteğe bağlı ücretli Plus paketi vardır. <a href="../privacy/">Gizlilik</a></p>
-</main><div class="b"><a href="https://apps.apple.com/tr/app/id6834087868">App Store'dan ücretsiz indir</a><small>iPhone · iOS 17 ve sonrası</small></div></body></html>
+  :root { --bg:#F7F1E8; --surface:#FFF; --text:#1F2329; --muted:#5A606A; --ink:#1F2329; --line:#1F2329; --sun:#FFD45C; --mint:#CDEEDB; --coral:#FF9A85; --lilac:#C9B8FF; --plum:#46193B; --night:#1B1B4D; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#16191E; --surface:#22272F; --text:#F4EFE6; --muted:#A9B0BA; --line:#08090B; } }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html { scroll-behavior:smooth; -webkit-text-size-adjust:100%; }
+  body { background:var(--bg); color:var(--text); font:18px/1.55 ui-rounded,"SF Pro Rounded",-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif; -webkit-font-smoothing:antialiased; overflow-x:hidden; }
+  ::selection { background:var(--sun); color:var(--ink); }
+  img, video { display:block; max-width:100%; height:auto; }
+  a { color:inherit; text-underline-offset:3px; }
+  :focus-visible { outline:3px solid #2F6BFF; outline-offset:3px; border-radius:8px; }
+  .wrap { max-width:1120px; margin:0 auto; padding:0 20px; }
+  html[lang="tr"] [lang="en"], html[lang="en"] [lang="tr"] { display:none !important; }
+
+  h1, h2, h3 { font-weight:900; text-wrap:balance; }
+  h2 { font-size:clamp(34px,5vw,58px); line-height:1.04; letter-spacing:-.025em; }
+  h3 { font-size:22px; line-height:1.2; }
+  .lead { font-size:clamp(18px,1.7vw,21px); line-height:1.5; margin-top:16px; max-width:36ch; text-wrap:pretty; }
+  .card { border:3px solid var(--line); border-radius:36px; box-shadow:0 7px 0 var(--line); overflow:hidden; }
+  .btn { display:inline-flex; align-items:center; justify-content:center; gap:10px; min-height:58px; padding:14px 28px; border:3px solid #1F2329; border-radius:999px; box-shadow:0 5px 0 #1F2329; font-weight:900; font-size:19px; line-height:1.2; text-decoration:none; color:var(--ink); background:var(--sun); transition:transform .14s cubic-bezier(.2,.8,.2,1), box-shadow .14s cubic-bezier(.2,.8,.2,1); }
+  .btn:hover { transform:translateY(-2px); box-shadow:0 7px 0 #1F2329; }
+  .btn:active { transform:translateY(4px); box-shadow:0 1px 0 #1F2329; }
+  .btn:focus-visible { border-radius:999px; }
+  .btn svg { width:22px; height:22px; flex:none; }
+  .phone { border:9px solid #1F2329; border-radius:46px; overflow:hidden; background:#1F2329; box-shadow:0 22px 40px rgba(20,30,50,.28); }
+  .phone img { border-radius:36px; width:100%; }
+
+  /* hero: the app's own meadow */
+  .hero { position:relative; overflow:hidden; color:var(--ink); background:linear-gradient(#6FC3F7,#BDE6FF 46%,#E9F7FF 62%); border-bottom:3px solid var(--line); }
+  header.top { display:flex; align-items:center; justify-content:space-between; padding:18px 0; position:relative; z-index:3; }
+  .brand { display:flex; align-items:center; gap:10px; font-weight:900; font-size:22px; text-decoration:none; }
+  .brand img { width:42px; height:42px; border-radius:12px; border:2.5px solid #1F2329; }
+  .lang { display:flex; gap:6px; }
+  .lang button { font:inherit; font-weight:800; font-size:15px; width:46px; height:46px; border-radius:999px; border:2.5px solid #1F2329; background:#fff; color:#1F2329; cursor:pointer; }
+  .lang button[aria-pressed="true"] { background:var(--sun); }
+  .pitch { text-align:center; position:relative; z-index:2; padding-top:clamp(18px,3.4vh,44px); }
+  .pitch h1 { font-size:clamp(38px,7vw,84px); line-height:1.12; letter-spacing:-.03em; isolation:isolate; }
+  .hl { position:relative; z-index:-1; display:inline-block; line-height:1.06; background:var(--sun); padding:0 .16em; border-radius:.2em; }
+  .pitch .lead { margin:18px auto 24px; max-width:40ch; font-weight:600; }
+  .note { text-wrap:balance; font-size:15px; font-weight:600; margin-top:16px; }
+  .scene { position:relative; height:clamp(430px,44vw,620px); margin-top:8px; }
+  .land { position:absolute; left:50%; top:0; width:max(100%,940px); max-width:none; transform:translate(-50%,-22%); }
+  .grass { position:absolute; left:50%; bottom:-4px; width:max(100%,1100px); max-width:none; transform:translateX(-50%); z-index:4; }
+  .scene .phone { position:absolute; bottom:-14%; width:clamp(172px,21vw,290px); z-index:2; }
+  .scene .p1 { right:calc(50% + clamp(20px,9vw,130px)); transform:rotate(-7deg); }
+  .scene .p2 { left:calc(50% + clamp(20px,9vw,130px)); transform:rotate(7deg); }
+  .scene .momo { position:absolute; left:50%; bottom:4%; width:clamp(210px,27vw,390px); margin-left:calc(clamp(210px,27vw,390px) / -2); z-index:3; }
+  .scene .momo img { width:100%; transform-origin:50% 100%; animation:breathe 3.2s ease-in-out infinite; }
+  .scene .momo::before { content:""; position:absolute; left:14%; right:14%; bottom:-3%; height:12%; border-radius:50%; background:rgba(16,70,40,.38); filter:blur(9px); }
+  .cloud { position:absolute; z-index:0; animation:drift 26s ease-in-out infinite alternate; }
+  .c1 { width:clamp(120px,17vw,250px); left:4%; top:150px; } .c2 { width:clamp(100px,14vw,210px); right:5%; top:96px; animation-duration:34s; animation-direction:alternate-reverse; }
+  @keyframes breathe { 50% { transform:scale(1.025,.965); } }
+  @keyframes drift { to { transform:translateX(46px); } }
+
+  main > section, main > section.wrap { margin-top:clamp(72px,10vw,128px); }
+
+  /* lock */
+  .lock { background:var(--plum); color:#FFF3F6; display:grid; grid-template-columns:1.15fr .85fr; gap:24px; align-items:end; }
+  .lock .txt { padding:clamp(28px,5vw,64px) 0 0 clamp(24px,5vw,64px); align-self:stretch; display:flex; flex-direction:column; }
+  .lock .lead { color:#F1D3DE; }
+  .lock ul { list-style:none; margin-top:22px; font-weight:700; }
+  .lock li { padding:11px 0; border-top:1.5px solid rgba(255,255,255,.2); max-width:30em; }
+  .lock .angry { width:min(320px,76%); margin:auto auto -10px; padding-top:28px; }
+  .lock .phone { width:min(340px,74vw); margin:clamp(28px,5vw,64px) auto -90px; }
+
+  /* breathe */
+  .breath { background:var(--mint); color:var(--ink); display:grid; grid-template-columns:1fr 1fr; align-items:center; }
+  .breath .txt { padding:clamp(28px,5vw,64px); order:2; padding-left:8px; position:relative; z-index:1; }
+  .breath video { width:128%; max-width:none; margin:-12% -14%; -webkit-mask:radial-gradient(closest-side,#000 74%,transparent 98%); mask:radial-gradient(closest-side,#000 74%,transparent 98%); }
+
+  /* focus: full-width night run */
+  .focus { background:linear-gradient(#10103A,var(--night) 60%); color:#F3F0FF; text-align:center; overflow:hidden; border-block:3px solid var(--line); padding-top:clamp(56px,8vw,104px); }
+  .focus .wrap { position:relative; z-index:1; }
+  .focus .lead { color:#CFCBF2; margin-inline:auto; max-width:44ch; }
+  .focus video { width:100%; height:clamp(300px,46vw,760px); object-fit:cover; object-position:40% 100%; margin-top:-2%; -webkit-mask:linear-gradient(transparent,#000 16%); mask:linear-gradient(transparent,#000 16%); }
+
+  /* moods */
+  .moods { text-align:center; }
+  .moods .lead { color:var(--muted); margin-inline:auto; max-width:44ch; }
+  .row { display:grid; grid-template-columns:1fr 1.35fr 1fr; gap:clamp(10px,3vw,40px); align-items:end; max-width:940px; margin:44px auto 0; }
+  .row figcaption { display:inline-block; margin-top:18px; font-weight:900; font-size:clamp(14px,1.8vw,19px); line-height:1.3; padding:6px 16px; border-radius:999px; border:2.5px solid var(--line); background:var(--surface); }
+  .row img { margin:0 auto; width:100%; }
+
+  /* insights and privacy */
+  .data { background:var(--lilac); color:var(--ink); display:grid; grid-template-columns:.85fr 1.15fr; gap:24px; align-items:center; }
+  .data .phone { width:min(290px,72vw); margin:clamp(28px,5vw,64px) auto -120px; align-self:end; }
+  .data .txt { padding:clamp(28px,5vw,64px); padding-left:8px; }
+  .data dl { margin-top:26px; }
+  .data dt { font-weight:900; font-size:20px; padding-top:14px; border-top:1.5px solid rgba(31,35,41,.28); }
+  .data dd { padding-bottom:14px; }
+  .small { font-size:14px; font-weight:600; }
+
+  .faq { display:grid; grid-template-columns:.7fr 1.3fr; gap:24px 48px; }
+  details { border-bottom:2px solid color-mix(in srgb,var(--text) 22%,transparent); }
+  summary { font-weight:800; font-size:20px; line-height:1.3; cursor:pointer; list-style:none; padding:20px 0; display:flex; align-items:center; justify-content:space-between; gap:16px; }
+  summary::-webkit-details-marker { display:none; }
+  summary::after { content:""; flex:none; width:12px; height:12px; border:solid currentColor; border-width:0 3px 3px 0; border-radius:2px; transform:translateY(-3px) rotate(45deg); transition:transform .25s cubic-bezier(.2,.8,.2,1); }
+  details[open] summary::after { transform:translateY(3px) rotate(225deg); }
+  details p { color:var(--muted); padding:0 28px 22px 0; max-width:64ch; }
+
+  .final { background:var(--sun); color:var(--ink); display:grid; grid-template-columns:1fr 1fr; align-items:end; }
+  .final .txt { padding:clamp(28px,5vw,64px); padding-right:0; align-self:center; }
+  .final .btn { background:#fff; margin-top:26px; }
+  .final img { width:min(430px,88%); margin:36px auto 14px; }
+
+  footer { padding:56px 0 64px; color:var(--muted); font-size:16px; display:flex; flex-wrap:wrap; gap:14px 28px; justify-content:space-between; }
+  footer nav { display:flex; flex-wrap:wrap; gap:14px 28px; }
+  footer a { font-weight:700; text-decoration:none; padding:8px 0; } footer a:hover { text-decoration:underline; }
+
+  @media (max-width:760px) {
+    .lock, .breath, .data, .faq, .final { grid-template-columns:1fr; }
+    .lock .txt, .breath .txt, .data .txt, .final .txt { padding:32px 24px 8px; order:0; }
+    .lock .angry { display:none; }
+    .lock .phone { margin-top:20px; } .data .phone { margin-top:16px; order:2; }
+    .breath video { width:112%; margin:-10% -6% -4%; }
+    .scene .p1 { right:calc(50% + 8px); } .scene .p2 { left:calc(50% + 8px); }
+    .scene .phone { bottom:8%; border-width:7px; border-radius:34px; } .scene .phone img { border-radius:27px; }
+    .c1 { top:84px; left:-8%; } .c2 { top:300px; right:-10%; }
+    .pitch .btn { width:100%; max-width:380px; font-size:18px; padding-inline:12px; }
+    .final img { width:78%; margin-top:20px; }
+  }
+  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation:none !important; transition:none !important; } html { scroll-behavior:auto; } }
+
+  .bar { position:fixed; inset:auto 0 0; z-index:20; padding:12px 16px calc(14px + env(safe-area-inset-bottom)); background:var(--bg); border-top:3px solid var(--line); transform:translateY(110%); visibility:hidden; transition:transform .32s cubic-bezier(.2,.8,.2,1), visibility 0s .32s; }
+  .bar.on { transform:none; visibility:visible; transition:transform .32s cubic-bezier(.2,.8,.2,1); }
+  .bar .btn { display:flex; max-width:440px; margin:0 auto; font-size:18px; padding-inline:12px; }
+  footer { padding-bottom:150px; }
+</style>
+</head>
+<body>
+<div class="hero">
+  <img class="cloud c1" src="img/3d/bulut0.webp" alt="" width="496" height="245"><img class="cloud c2" src="img/3d/bulut1.webp" alt="" width="432" height="200">
+  <div class="wrap">
+    <header class="top">
+      <a class="brand" href="./"><img src="img/icon.png" alt="">OUTMIND</a>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-set-lang="tr" aria-pressed="true">TR</button>
+        <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </header>
+    <div class="pitch">
+      <h1 lang="tr">Seni oyalayanı<br><span class="hl">Momo</span> kilitler.</h1><h1 lang="en">Distracting apps?<br><span class="hl">Momo</span> locks them.</h1>
+      <p class="lead" lang="tr">Uygulamaları ve süreyi sen seç, OUTMIND kilitlesin. Açmaya kalkarsan karşına Momo çıkar.</p><p class="lead" lang="en">Pick the apps and the hours, and OUTMIND locks them. Try to open one and Momo is there.</p>
+      <a class="btn" href="https://apps.apple.com/tr/app/id6834087868"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.78c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.76 2.28-1.6 2.78-.41 6.9 1.15 9.16.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.23-.02 2.01-1.12 2.76-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.42-3.65zM14.1 6.02c.63-.77 1.06-1.83.94-2.89-.91.04-2.01.61-2.66 1.37-.58.67-1.09 1.75-.96 2.79 1.02.08 2.05-.52 2.68-1.27z"/></svg><span lang="tr">App Store'dan ücretsiz indir</span><span lang="en">Get it free on the App Store</span></a>
+      <p class="note" lang="tr">iPhone, iOS 17 ve sonrası. Hesap yok, reklam yok.</p><p class="note" lang="en">iPhone, iOS 17 or later. No account, no ads.</p>
+    </div>
+  </div>
+  <div class="scene">
+    <img class="land" src="img/3d/cayir.webp" srcset="img/3d/cayir-s.webp 1296w, img/3d/cayir.webp 2592w" sizes="max(100vw, 940px)" alt="" width="2592" height="1800">
+    <div class="phone p1"><img lang="tr" src="img/3d/tr-kilit.webp" alt="Kilit ekranı: kızgın Momo, "Tamam, artık yeter!"" width="600" height="1304"><img lang="en" src="img/3d/en-kilit.webp" alt="Lock screen: angry Momo, "Okay, that&#39;s enough!"" width="600" height="1304"></div>
+    <div class="phone p2"><img lang="tr" src="img/3d/tr-ana.webp" alt="Ana sayfa: Momo kendi dünyasında" width="600" height="1304"><img lang="en" src="img/3d/en-ana.webp" alt="Home: Momo in its world" width="600" height="1304"></div>
+    <div class="momo"><img src="img/3d/momo.webp" alt="Momo" width="760" height="675" fetchpriority="high"></div>
+    <img class="grass" src="img/3d/cim.webp" alt="" width="2592" height="148">
+  </div>
+</div>
+
+<main>
+  <section class="wrap"><div class="card lock">
+    <div class="txt">
+      <h2 lang="tr">Kendi kurallarını sen koy.</h2><h2 lang="en">Make your own rules.</h2>
+      <p class="lead" lang="tr">Hangi uygulama, hangi saatte, günde kaç dakika? Bir kere ayarla, gerisini Momo tutar. Açmayı denedikçe daha da kızar.</p><p class="lead" lang="en">Which apps, which hours, how many minutes a day? Set it once and Momo holds the line. The more you try, the grumpier it gets.</p>
+      <ul>
+        <li lang="tr">Saatli kilitler ve günlük süre sınırı</li><li lang="en">Schedules and daily time limits</li>
+        <li lang="tr">Yatma saatinde telefonu kilitleyen gece modu (Plus)</li><li lang="en">Night mode that locks the phone at bedtime (Plus)</li>
+        <li lang="tr">Kaçış yollarını kapatan sıkı mod (Plus)</li><li lang="en">Strict mode that closes your escape hatches (Plus)</li>
+      </ul>
+      <img class="angry" src="img/3d/kizgin.webp" alt="" width="640" height="615" loading="lazy">
+    </div>
+    <div class="phone "><img lang="tr" src="img/3d/tr-kural.webp" alt="Kurallar ekranı: yeni kural, gece modu, sıkı mod" width="600" height="1304" loading="lazy"><img lang="en" src="img/3d/en-kural.webp" alt="Rules screen: new rule, night mode, strict mode" width="600" height="1304" loading="lazy"></div>
+  </div></section>
+
+  <section class="focus">
+    <div class="wrap">
+      <h2 lang="tr">Odaklan, Momo koşsun.</h2><h2 lang="en">Focus, and Momo runs.</h2>
+      <p class="lead" lang="tr">Ders, iş ya da kitap için süreyi başlat. Seni oyalayanlar kilitli kalır, geri sayım kilit ekranında görünür. Durursan Momo da uyuklar.</p><p class="lead" lang="en">Start a timer for study, work or a book. Distractions stay locked and the countdown shows on your Lock Screen. Pause, and Momo dozes off.</p>
+    </div>
+    <video src="img/3d/kos.mp4" poster="img/3d/kos.jpg" muted loop playsinline preload="none" width="1440" height="720" aria-label="Momo"></video>
+  </section>
+
+  <section class="wrap"><div class="card breath">
+    <div class="txt">
+      <h2 lang="tr">Gerçekten lazımsa, önce bir nefes.</h2><h2 lang="en">Really need it? One breath first.</h2>
+      <p class="lead" lang="tr">Kilit seni hapsetmez. Momo'yla nefes alır, kısa bir mola seçersin. Süre bitince uygulama yeniden kilitlenir.</p><p class="lead" lang="en">The lock never traps you. Breathe with Momo, then take a short break. When it ends, the app locks again.</p>
+    </div>
+    <video src="img/3d/nefes.mp4" poster="img/3d/nefes.jpg" muted loop playsinline preload="none" width="720" height="720" aria-label="Momo"></video>
+  </div></section>
+
+  <section class="wrap moods">
+    <h2 lang="tr">Ekranı azalt, Momo büyüsün.</h2><h2 lang="en">Scroll less, Momo grows.</h2>
+    <p class="lead" lang="tr">Momo gününe bakar. İyi giderse çiçek açar, zor günde biraz solar. Ertesi gün yeniden toparlanır.</p><p class="lead" lang="en">Momo follows your day. A good one makes it bloom, a rough one makes it fade a little. It can bounce back the next day.</p>
+    <div class="row">
+      <figure><img src="img/3d/bulutlu.webp" alt="" width="460" height="428" loading="lazy"><figcaption lang="tr">Bulutlu</figcaption><figcaption lang="en">Cloudy</figcaption></figure>
+      <figure><img src="img/3d/gelisiyor.webp" alt="" width="460" height="416" loading="lazy"><figcaption lang="tr">Gelişiyor</figcaption><figcaption lang="en">Thriving</figcaption></figure>
+      <figure><img src="img/3d/soluyor.webp" alt="" width="460" height="425" loading="lazy"><figcaption lang="tr">Soluyor</figcaption><figcaption lang="en">Wilting</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="wrap"><div class="card data">
+    <div class="phone "><img lang="tr" src="img/3d/tr-rapor.webp" alt="Rapor ekranı, örnek sayılarla" width="600" height="1304" loading="lazy"><img lang="en" src="img/3d/en-rapor.webp" alt="Insights screen with sample numbers" width="600" height="1304" loading="lazy"></div>
+    <div class="txt">
+      <h2 lang="tr">Zamanın nereye gidiyor? Sadece sen gör.</h2><h2 lang="en">See where your time goes. Only you can.</h2>
+      <p class="lead" lang="tr">Günlük ekran süren, telefonu kaç kez eline aldığın ve en çok kullandığın uygulamalar iPhone'unda kalır.</p><p class="lead" lang="en">Your daily screen time, pickups and most used apps stay on your iPhone.</p>
+      <dl>
+        <dt lang="tr">Hesap yok</dt><dt lang="en">No account</dt><dd lang="tr">Kayıt yok, giriş yok. İndir ve başla.</dd><dd lang="en">No sign-up, no login. Download and go.</dd>
+        <dt lang="tr">Reklam yok</dt><dt lang="en">No ads</dt><dd lang="tr">Ekran süreni azaltırken reklam izlemezsin.</dd><dd lang="en">You came here to look at your phone less.</dd>
+        <dt lang="tr">Veri toplanmaz</dt><dt lang="en">No data collected</dt><dd lang="tr">Takip yok, sunucu yok.</dd><dd lang="en">No tracking, no servers.</dd>
+      </dl>
+      <p class="small" lang="tr">Ekrandaki sayılar örnektir.</p><p class="small" lang="en">Numbers on the screen are samples.</p>
+    </div>
+  </div></section>
+
+  <section class="wrap faq">
+    <h2 lang="tr">Merak edilenler</h2><h2 lang="en">Questions</h2>
+    <div><details><summary><span lang="tr">OUTMIND ücretli mi?</span><span lang="en">Is OUTMIND paid?</span></summary>
+        <p lang="tr">İndirmesi ücretsiz: 3 kurala kadar kilit, odak ve Momo dahil. Sınırsız kural, gece modu, sıkı mod ve 30 günlük rapor isteğe bağlı OUTMIND Plus'ta. Reklam yok.</p><p lang="en">It's free to download, with up to 3 blocking rules, focus and Momo included. Unlimited rules, night mode, strict mode and 30-day insights are in the optional OUTMIND Plus. No ads.</p></details>
+      <details><summary><span lang="tr">Neden Ekran Süresi izni istiyor?</span><span lang="en">Why does it ask for Screen Time access?</span></summary>
+        <p lang="tr">Uygulamaları engellemek ve kullanımını göstermek için Apple'ın Ekran Süresi altyapısını kullanır. İzin sadece bu cihazda geçerlidir ve veriler Apple'ın korumalı alanından çıkmaz.</p>
+        <p lang="en">Blocking apps and showing your usage use Apple's Screen Time framework. Access stays on this device and the data never leaves Apple's sandbox.</p></details>
+      <details><summary><span lang="tr">Engellenen uygulamayı hiç açamaz mıyım?</span><span lang="en">Can I never open a blocked app?</span></summary>
+        <p lang="tr">Açabilirsin. "Gerçekten lazım" dediğinde önce Momo'yla nefes alırsın, sonra kısa bir mola seçebilirsin. Sıkı mod açıksa bekleme uzar, yazılı sebep istenir ve günlük mola sayısı sınırlanır.</p>
+        <p lang="en">You can. Tap "I really need it", breathe with Momo first, then take a short break. With strict mode on, the wait is longer, a written reason is required, and breaks per day are capped.</p></details>
+      <details><summary><span lang="tr">Hangi cihazlarda çalışır?</span><span lang="en">Which devices does it run on?</span></summary>
+        <p lang="tr">iOS 17 veya sonrası yüklü iPhone'larda.</p><p lang="en">iPhone with iOS 17 or later.</p></details></div>
+  </section>
+
+  <section class="wrap"><div class="card final">
+    <div class="txt"><h2 lang="tr">Momo hazır. Sen?</h2><h2 lang="en">Momo's ready. Are you?</h2>
+      <a class="btn" href="https://apps.apple.com/tr/app/id6834087868"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.78c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.76 2.28-1.6 2.78-.41 6.9 1.15 9.16.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.23-.02 2.01-1.12 2.76-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.42-3.65zM14.1 6.02c.63-.77 1.06-1.83.94-2.89-.91.04-2.01.61-2.66 1.37-.58.67-1.09 1.75-.96 2.79 1.02.08 2.05-.52 2.68-1.27z"/></svg><span lang="tr">App Store'dan indir</span><span lang="en">Get the app</span></a></div>
+    <img src="img/3d/momo.webp" alt="" width="760" height="675" loading="lazy">
+  </div></section>
+</main>
+<div class="wrap">
+  <footer>
+    <span>© 2026 OUTMIND</span>
+    <nav>
+      <a href="privacy/"><span lang="tr">Gizlilik politikası</span><span lang="en">Privacy policy</span></a>
+      <a href="mailto:outminda@gmail.com?subject=OUTMIND"><span lang="tr">Destek: outminda@gmail.com</span><span lang="en">Support: outminda@gmail.com</span></a>
+    </nav>
+  </footer>
+</div>
+<div class="bar"><a class="btn" href="https://apps.apple.com/tr/app/id6834087868"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.78c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.76 2.28-1.6 2.78-.41 6.9 1.15 9.16.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.23-.02 2.01-1.12 2.76-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.42-3.65zM14.1 6.02c.63-.77 1.06-1.83.94-2.89-.91.04-2.01.61-2.66 1.37-.58.67-1.09 1.75-.96 2.79 1.02.08 2.05-.52 2.68-1.27z"/></svg><span lang="tr">App Store'dan ücretsiz indir</span><span lang="en">Get it free on the App Store</span></a></div>
+<script>
+  (function () {
+    var saved = null;
+    try { saved = localStorage.getItem('outmind.lang'); } catch (e) {}
+    var q = (location.search.match(/[?&]lang=(tr|en)/) || [])[1];
+    var lang = q || saved || 'tr';
+    function apply(l) {
+      document.documentElement.lang = l;
+      document.querySelectorAll('[data-set-lang]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.setLang === l)); });
+      document.title = l === 'tr' ? "OUTMIND · Seni oyalayan uygulamaları kilitle" : 'OUTMIND · Lock the apps that distract you';
+    }
+    apply(lang);
+    document.querySelectorAll('[data-set-lang]').forEach(function (b) {
+      b.addEventListener('click', function () { apply(b.dataset.setLang); try { localStorage.setItem('outmind.lang', b.dataset.setLang); } catch (e) {} });
+    });
+    // the download button stays at hand once the first one has scrolled away
+    var bar = document.querySelector('.bar');
+    if ('IntersectionObserver' in window) new IntersectionObserver(function (e) { bar.classList.toggle('on', !e[0].isIntersecting); }).observe(document.querySelector('.pitch .btn'));
+    else bar.classList.add('on');
+    // films play only while on screen, and never with Reduce Motion
+    var still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!still && 'IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (es) { es.forEach(function (e) {
+        if (e.isIntersecting) { var p = e.target.play(); if (p) p.catch(function () {}); } else e.target.pause();
+      }); }, { rootMargin: '200px 0px' });
+      document.querySelectorAll('video').forEach(function (v) { io.observe(v); });
+    }
+  })();
+</script>
+</body>
+</html>
